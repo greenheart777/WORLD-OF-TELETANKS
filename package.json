@@ -1,0 +1,25 @@
+{
+  "name": "world-of-teletanks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "start": "npm run build && node server.js",
+    "test": "node --test test/*.test.js",
+    "test:browser": "node test/browser.js",
+    "preview": "node test/preview.js",
+    "format": "prettier --write src test build.js server.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource/russo-one": "^5.2.0",
+    "express": "^5.1.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.55.0",
+    "prettier": "^3.10.3"
+  }
+}
