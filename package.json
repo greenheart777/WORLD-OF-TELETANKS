@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "build": "node build.js",
+    "build:pages": "node build.js --pages",
     "start": "npm run build && node server.js",
     "test": "node --test test/*.test.js",
     "test:browser": "node test/browser.js",
+    "test:pages": "node test/pages.js",
     "preview": "node test/preview.js",
     "format": "prettier --write src test build.js server.js"
   },

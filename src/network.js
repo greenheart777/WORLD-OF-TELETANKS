@@ -12,10 +12,11 @@ export class Session {
     this.closed = false
   }
   async open(mode, name, code) {
-    const { Soukai } = await import('/soukai.js')
+    const server = SOUKAI_ORIGIN
+    const { Soukai } = await import(server + '/soukai.js')
     if (this.closed) return
     const client = (this.client = new Soukai({
-      server: location.origin,
+      server,
       game: 'teletanks-3v3-v3',
       name,
     }))
